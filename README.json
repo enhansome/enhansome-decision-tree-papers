@@ -172,10 +172,10 @@
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T16:02:30Z",
-                "open_issues": 2023,
+                "open_issues": 2024,
                 "owner": "google-research",
                 "repo": "google-research",
-                "stars": 39564,
+                "stars": 39576,
                 "topics": [
                   "ai",
                   "machine-learning",
@@ -985,10 +985,10 @@
                 "language": "Jupyter Notebook",
                 "license": "MIT",
                 "last_commit": "2026-11-24T13:56:17Z",
-                "open_issues": 1032,
+                "open_issues": 1035,
                 "owner": "shap",
                 "repo": "shap",
-                "stars": 25900,
+                "stars": 25899,
                 "topics": [
                   "deep-learning",
                   "explainability",
@@ -1021,10 +1021,10 @@
                 "language": "Jupyter Notebook",
                 "license": "MIT",
                 "last_commit": "2026-11-24T13:56:17Z",
-                "open_issues": 1032,
+                "open_issues": 1035,
                 "owner": "shap",
                 "repo": "shap",
-                "stars": 25900,
+                "stars": 25899,
                 "topics": [
                   "deep-learning",
                   "explainability",
@@ -1244,7 +1244,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:18:49.368Z",
+    "last_updated": "2026-11-28T21:18:09.132Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of research papers on decision, classification and regression trees with implementations.",
@@ -1256,7 +1256,7 @@
       "open_issues": 4,
       "owner": "benedekrozemberczki",
       "repo": "awesome-decision-tree-papers",
-      "stars": 2480,
+      "stars": 2479,
       "topics": [
         "cart",
         "catboost",
